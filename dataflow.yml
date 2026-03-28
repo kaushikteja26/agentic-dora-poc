@@ -1,0 +1,10 @@
+nodes:
+  - id: agent
+    path: agent_node.py
+    outputs:
+      - robot_command
+
+  - id: robot
+    path: robot_node.py
+    inputs:
+      agent_command: agent/robot_command

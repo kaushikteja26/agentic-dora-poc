@@ -1,0 +1,6 @@
+{"timestamp":"2026-03-28T11:29:45.494221Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+[Agent] Node started. Preparing commands...
+[Agent] Sending command: {"action": "move_arm", "target": [0.5, 0.0, 0.2]}
+[Agent] Sending command: {"action": "move_arm", "target": [0.5, 0.0, 0.2]}
+[Agent] Sending command: {"action": "move_arm", "target": [0.5, 0.0, 0.2]}
+[Agent] Finished sending commands.

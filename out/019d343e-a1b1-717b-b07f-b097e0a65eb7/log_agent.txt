@@ -1,0 +1,10 @@
+{"timestamp":"2026-03-28T11:40:13.199837Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+[Agent] Node started. Waking up LLM...
+
+[Agent] Thinking about instruction: 'We need to pick up the object directly in front of the robot. Generate the target coordinates to move the arm forward.'...
+[Agent] LLM Decision: {"action": "move", "target": "[1.0, 0.0, -2.0]"}
+
+[Agent] Thinking about instruction: 'We need to pick up the object directly in front of the robot. Generate the target coordinates to move the arm forward.'...
+[Agent] LLM Decision: {"action": "Move Arm Forward", "target": [0.5, 1.2, -1]}
+
+[Agent] Finished tasks.

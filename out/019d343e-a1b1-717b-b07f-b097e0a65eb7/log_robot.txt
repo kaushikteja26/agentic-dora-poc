@@ -1,0 +1,4 @@
+{"timestamp":"2026-03-28T11:40:13.199684Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+[Robot] Node started. Waiting for instructions...
+[Robot] SUCCESS! Received executable command: {"action": "move", "target": "[1.0, 0.0, -2.0]"}
+[Robot] SUCCESS! Received executable command: {"action": "Move Arm Forward", "target": [0.5, 1.2, -1]}
